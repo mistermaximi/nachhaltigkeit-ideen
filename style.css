@@ -1,0 +1,37 @@
+
+body{
+    background: -moz-linear-gradient(to bottom, rgb(80, 196, 13), rgba(2, 163, 2, 0.822));
+    background-repeat: no repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+.Überschrift{
+    font-size: 300%;
+    font-family:fascinate ;
+}
+#box{
+    margin-left: auto;
+    margin-right: auto;
+    translate: 0 auto;
+     border-radius: 10%;
+    border: 0.1rem solid;
+    height: 10rem;
+    width: 50%;
+    background-image: url(360_F_557743895_W4nJ0PCDpK8tgPNgS5Wqe1Ya6nAUFoCI.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    top: 0vh;
+    text-align: center;
+    font-size: 150%;
+}
+.boxibox{
+    margin-top: 10%;
+}
+@keyframes lustigundso{
+    from{margin-left: 0%;}
+    to{margin-left: 0%;}
+}
+.boxibox:hover {
+    transform: scale(1.1)
+}
