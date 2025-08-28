@@ -39,10 +39,6 @@ div div{
     opacity: 0.2;
 }
 
-.box2:hover .image{
-    opacity: 0.2;
-}
-
 #block-section {
     position: relative;
     height: 90vh;
