@@ -1,37 +1,71 @@
 
 body{
-    background: -moz-linear-gradient(to bottom, rgb(80, 196, 13), rgba(2, 163, 2, 0.822));
-    background-repeat: no repeat;
+    background: -moz-linear-gradient(to bottom, rgb(255, 199, 16), rgba(2, 163, 2, 0.822));
+    background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: cover;
 }
 .Überschrift{
     font-size: 300%;
-    font-family:fascinate ;
+    font-family:fascinate;
+    font-style: bold;
 }
-#box{
-    margin-left: auto;
-    margin-right: auto;
-    translate: 0 auto;
-     border-radius: 10%;
-    border: 0.1rem solid;
-    height: 10rem;
-    width: 50%;
-    background-image: url(360_F_557743895_W4nJ0PCDpK8tgPNgS5Wqe1Ya6nAUFoCI.jpg);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    top: 0vh;
-    text-align: center;
-    font-size: 150%;
+
+.box{
+    position: relative;
+    width: 75%;
+    translate: 0 75px;
+    margin: auto;
 }
-.boxibox{
-    margin-top: 10%;
+
+div div{
+    translate:0 500px;
 }
-@keyframes lustigundso{
-    from{margin-left: 0%;}
-    to{margin-left: 0%;}
+.image {
+    opacity: 1;
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: .7s ease;
+    backface-visibility: hidden;
+    border-radius: 100px;
 }
-.boxibox:hover {
-    transform: scale(1.1)
+
+.box:hover .image {
+    opacity: 0.2;
+}
+
+.box2{
+    position: relative;
+    width: 75%;
+
+    margin: auto;
+
+    transform: translate(0, 200px);
+}
+
+.box2:hover .image{
+    opacity: 0.2;
+}
+
+#block-section {
+    height: 90vh;
+    width: 100vw;
+    border: 2px black;
+    overflow: hidden;
+
+    img {
+        height: max-content;
+        opacity: 1;
+    }
+
+    #content {
+        transform: translate(0, -50vw);
+    }
+
+    :hover {
+        img {
+            opacity: 0;
+        }
+    }
 }
